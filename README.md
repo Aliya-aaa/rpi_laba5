@@ -1,16 +1,66 @@
 # Лабораторная работа 5
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Установка и запуск
 
-Currently, two official plugins are available:
+### 1. Клонировать репозиторий
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+git clone https://github.com/Aliya-aaa/rpi_laba3.git
+cd rpi_laba3
+```
 
-## React Compiler
+### 2. Установить зависимости
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+```
 
-## Expanding the Oxlint configuration
+### 3. Запустить dev-сервер
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm run dev
+```
+
+Сайт будет доступен по адресу: [http://localhost:5173/](http://localhost:5173/)
+
+### 4. Дополнительные команды
+
+```bash
+npm run build   # Сборка проекта для продакшена
+npm run lint    # Проверка кода линтером oxlint
+```
+
+## Структура
+
+```text
+src/
+├── components/
+│   ├── Header/          # Навигационная панель
+│   └── Bottom/     # Карточки этапов
+├── pages/
+│   ├── HomePage.jsx     # Главная страница по макету
+│   └── PlaceholderPage.jsx  # Страница для разделов меню
+├── App.jsx              # Конфигурация маршрутов
+├── index.css            # Глобальные стили и цветовые переменные
+└── main.jsx             # Точка входа
+```
+
+## Метрики
+
+Performance: 62
+
+First Contentful Paint: 2.6 s
+
+Total Blocking Time: 0 ms
+
+Speed Index: 2.7 s
+
+Largest Contentful Paint: 4.7 s
+
+Cumulative Layout Shift: 0
+
+Accessibility: 94
+
+Best Practices: 100
+
+SEO: 82
