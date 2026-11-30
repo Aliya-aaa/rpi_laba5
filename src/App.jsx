@@ -1,14 +1,24 @@
+import { BrowserRouter, Routes, Route, useNavigate } from 'react-router-dom';
 import Header from './components/Header/Header';
 import HomePage from './pages/HomePage';
+import PlaceholderPage from './pages/PlaceholderPage';
 
-export default function App() {
+function Layout() {
+  const navigate = useNavigate();
+
   return (
     <div className="app-container">
       <div>
-        <Header />
-        <HomePage />
+        <Header onDetailsClick={() => navigate('/exposition')} />
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/exposition" element={<PlaceholderPage title="Экспозиция" />} />
+          <Route path="/events" element={<PlaceholderPage title="События" />} />
+          <Route path="/media" element={<PlaceholderPage title="Медиа" />} />
+          <Route path="/history" element={<PlaceholderPage title="История" />} />
+          <Route path="/tickets" element={<PlaceholderPage title="Билеты" />} />
+        </Routes>
       </div>
-
       <footer
         style={{
           textAlign: 'right',
@@ -19,8 +29,15 @@ export default function App() {
           letterSpacing: '0.5px',
         }}
       >
-        ВАРИАНТ 07 / 30
       </footer>
     </div>
+  );
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Layout />
+    </BrowserRouter>
   );
 }

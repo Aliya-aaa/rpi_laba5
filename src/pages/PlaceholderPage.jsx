@@ -8,7 +8,7 @@ export default function PlaceholderPage({ title }) {
       </div>
       <h1 style={{ fontSize: '42px', marginBottom: '20px' }}>{title}</h1>
       <p style={{ color: 'var(--text-secondary)', fontSize: '18px', marginBottom: '36px', maxWidth: '600px' }}>
-        Содержимое раздела «{title}» находится в разработке. Используйте навигационную панель сверху, чтобы вернуться на главную страницу.
+        Содержимое раздела находится в разработке. Используйте навигационную панель сверху, чтобы вернуться на главную страницу
       </p>
       <Link
         to="/"

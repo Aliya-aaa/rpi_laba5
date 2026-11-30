@@ -1,26 +1,37 @@
+import { NavLink } from 'react-router-dom';
 import './Header.css';
 
-const NAV_ITEMS = ['Главная', 'Экспозиция', 'События', 'Медиа', 'История', 'Билеты'];
+const NAV_ITEMS = [
+  { path: '/', label: 'Главная' },
+  { path: '/exposition', label: 'Экспозиция' },
+  { path: '/events', label: 'События' },
+  { path: '/media', label: 'Медиа' },
+  { path: '/history', label: 'История' },
+  { path: '/tickets', label: 'Билеты' },
+];
 
-export default function Header() {
+export default function Header({ onDetailsClick }) {
   return (
     <header className="header">
-      <div className="header__logo">FRAME</div>
+      <NavLink to="/" className="header__logo">
+        FRAME
+      </NavLink>
 
       <nav className="header__nav">
-        {NAV_ITEMS.map((label, index) => (
-          <a
-            key={label}
-            href="#section"
-            onClick={(e) => e.preventDefault()}
-            className={`header__link ${index === 0 ? 'header__link--active' : ''}`}
+        {NAV_ITEMS.map((item) => (
+          <NavLink
+            key={item.path}
+            to={item.path}
+            className={({ isActive }) =>
+              `header__link ${isActive ? 'header__link--active' : ''}`
+            }
           >
-            {label}
-          </a>
+            {item.label}
+          </NavLink>
         ))}
       </nav>
 
-      <button type="button" className="header__btn">
+      <button className="header__btn" onClick={onDetailsClick}>
         Подробнее
       </button>
     </header>
