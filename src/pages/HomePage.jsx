@@ -4,7 +4,7 @@ import './HomePage.css';
 
 export default function HomePage() {
   const [activeCard, setActiveCard] = useState('01');
-  const [accentTheme, setAccentTheme] = useState('orange'); // 'orange' | 'yellow'
+  const [accentTheme, setAccentTheme] = useState('orange'); 
 
   return (
     <main className="home">
@@ -21,6 +21,7 @@ export default function HomePage() {
           <span className="hero-banner__number">{activeCard}</span>
           <span className="hero-banner__action">ИССЛЕДУЙТЕ</span>
         </div>
+
         <div className="hero-content">
           <h1 className="hero-content__title">
             Технологии для

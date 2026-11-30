@@ -1,7 +1,10 @@
-import { BrowserRouter, Routes, Route, useNavigate } from 'react-router-dom';
 import Header from './components/Header/Header';
 import HomePage from './pages/HomePage';
 import PlaceholderPage from './pages/PlaceholderPage';
+import { HashRouter, Routes, Route, useNavigate } from 'react-router-dom';
+
+
+
 
 function Layout() {
   const navigate = useNavigate();
@@ -36,8 +39,8 @@ function Layout() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Layout />
-    </BrowserRouter>
+    </HashRouter>
   );
 }
