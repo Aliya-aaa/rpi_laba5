@@ -49,7 +49,7 @@ src/
 └── main.jsx             # Точка входа
 ```
 
-## Метрики
+## Метрики до
 
 Performance: 62
 
@@ -68,3 +68,23 @@ Accessibility: 94
 Best Practices: 100
 
 SEO: 82
+
+## Метрики после
+
+Performance: 62
+
+First Contentful Paint: 2.6 s
+
+Total Blocking Time: 10 ms
+
+Speed Index: 2.7 s
+
+Largest Contentful Paint: 4.7 s
+
+Cumulative Layout Shift: 0,001
+
+Accessibility: 100
+
+Best Practices: 100
+
+SEO: 90

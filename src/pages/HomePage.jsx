@@ -37,8 +37,11 @@ export default function HomePage() {
 
           <div className="hero-content__controls">
             <button
+              type="button"
               className="btn-yellow"
-              onClick={() => setAccentTheme((prev) => (prev === 'orange' ? 'yellow' : 'orange'))}
+              onClick={() =>
+                setAccentTheme((prev) => (prev === 'orange' ? 'yellow' : 'orange'))
+              }
             >
               Подробнее
             </button>
